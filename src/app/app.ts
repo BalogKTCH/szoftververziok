@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Szoft } from "./szoft/szoft";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Szoft],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
